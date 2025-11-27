@@ -1,3 +1,3 @@
-## SMS
+## Flex
 
-Go to the master branch to get the source code
+Manages Student and Admin and Teacher tasks efficiently
